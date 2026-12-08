@@ -1,0 +1,18 @@
+[
+  {"id": "P01", "name": "宽窄巷子", "city": "成都", "type": "街区", "lat": 30.6699, "lon": 104.0575, "open": "08:00", "close": "22:00", "duration": 90, "ticket": 0, "rating": 4.5, "tags": ["古建", "美食", "拍照"]},
+  {"id": "P02", "name": "人民公园·鹤鸣茶社", "city": "成都", "type": "休闲", "lat": 30.6696, "lon": 104.0543, "open": "06:30", "close": "22:00", "duration": 60, "ticket": 0, "rating": 4.4, "tags": ["美食", "休闲", "本地生活"]},
+  {"id": "P03", "name": "武侯祠", "city": "成都", "type": "古建", "lat": 30.6450, "lon": 104.0430, "open": "08:00", "close": "19:00", "duration": 90, "ticket": 50, "rating": 4.6, "tags": ["古建", "历史", "三国"]},
+  {"id": "P04", "name": "锦里古街", "city": "成都", "type": "街区", "lat": 30.6455, "lon": 104.0425, "open": "10:00", "close": "22:30", "duration": 90, "ticket": 0, "rating": 4.3, "tags": ["古建", "美食", "夜景"]},
+  {"id": "P05", "name": "杜甫草堂", "city": "成都", "type": "古建", "lat": 30.6630, "lon": 104.0270, "open": "09:00", "close": "18:00", "duration": 90, "ticket": 50, "rating": 4.5, "tags": ["古建", "人文", "园林"]},
+  {"id": "P06", "name": "青城山", "city": "成都", "type": "自然", "lat": 30.9020, "lon": 103.5670, "open": "08:00", "close": "17:00", "duration": 240, "ticket": 80, "rating": 4.7, "tags": ["自然", "爬山", "道教"]},
+  {"id": "P07", "name": "都江堰景区", "city": "成都", "type": "自然", "lat": 31.0010, "lon": 103.6170, "open": "08:00", "close": "18:00", "duration": 180, "ticket": 80, "rating": 4.6, "tags": ["古建", "自然", "水利工程"]},
+  {"id": "P08", "name": "大熊猫繁育研究基地", "city": "成都", "type": "自然", "lat": 30.7330, "lon": 104.1460, "open": "07:30", "close": "18:00", "duration": 180, "ticket": 55, "rating": 4.8, "tags": ["自然", "动物", "亲子"]},
+  {"id": "P09", "name": "春熙路·太古里", "city": "成都", "type": "街区", "lat": 30.6520, "lon": 104.0800, "open": "10:00", "close": "22:00", "duration": 90, "ticket": 0, "rating": 4.4, "tags": ["购物", "美食", "潮流"]},
+  {"id": "P10", "name": "四川博物院", "city": "成都", "type": "博物馆", "lat": 30.6640, "lon": 104.0280, "open": "09:00", "close": "17:00", "duration": 120, "ticket": 0, "rating": 4.5, "tags": ["博物馆", "历史", "免费"]},
+  {"id": "P11", "name": "金沙遗址博物馆", "city": "成都", "type": "博物馆", "lat": 30.6810, "lon": 104.0120, "open": "08:00", "close": "18:00", "duration": 120, "ticket": 70, "rating": 4.6, "tags": ["博物馆", "考古", "历史"]},
+  {"id": "P12", "name": "玉林路小酒馆街区", "city": "成都", "type": "美食", "lat": 30.6320, "lon": 104.0590, "open": "17:00", "close": "23:59", "duration": 120, "ticket": 0, "rating": 4.2, "tags": ["美食", "夜生活", "音乐"]},
+  {"id": "P13", "name": "奎星楼街", "city": "成都", "type": "美食", "lat": 30.6720, "lon": 104.0550, "open": "11:00", "close": "22:00", "duration": 90, "ticket": 0, "rating": 4.3, "tags": ["美食", "小吃", "本地"]},
+  {"id": "P14", "name": "望江楼公园", "city": "成都", "type": "古建", "lat": 30.6380, "lon": 104.0900, "open": "06:00", "close": "21:00", "duration": 60, "ticket": 20, "rating": 4.2, "tags": ["古建", "园林", "竹林"]},
+  {"id": "P15", "name": "东郊记忆", "city": "成都", "type": "街区", "lat": 30.6630, "lon": 104.1350, "open": "10:00", "close": "22:00", "duration": 120, "ticket": 0, "rating": 4.3, "tags": ["街区", "文创", "拍照"]},
+  {"id": "P16", "name": "文殊院", "city": "成都", "type": "古建", "lat": 30.6790, "lon": 104.0730, "open": "08:00", "close": "17:00", "duration": 60, "ticket": 0, "rating": 4.4, "tags": ["古建", "寺庙", "免费"]}
+]

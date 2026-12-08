@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "travel-agent"
+version = "2.0.0"
+description = "LLM 多智能体协作智能出行规划系统：模型自主调度 + 确定性约束校验"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["multi-agent", "llm-orchestration", "rag", "trip-planning", "constraint-satisfaction"]
+dependencies = ["python-dotenv>=1.0.0"]
+
+[project.scripts]
+travel-agent = "travel_agent.cli:main"
+
+[tool.setuptools]
+packages = ["travel_agent"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "RUF"]
+ignore = ["S101", "E501", "B008", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E402"]

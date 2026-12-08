@@ -1,0 +1,7 @@
+[
+  {"id": "H1", "name": "春熙路智选假日", "level": "舒适", "price": 420, "district": "春熙路", "lat": 30.6525, "lon": 104.0790, "rating": 4.4},
+  {"id": "H2", "name": "宽窄巷子亚朵", "level": "高档", "price": 560, "district": "宽窄巷子", "lat": 30.6700, "lon": 104.0560, "rating": 4.6},
+  {"id": "H3", "name": "人民公园青年旅舍", "level": "经济", "price": 140, "district": "人民公园", "lat": 30.6690, "lon": 104.0540, "rating": 4.1},
+  {"id": "H4", "name": "天府广场全季", "level": "舒适", "price": 380, "district": "天府广场", "lat": 30.6570, "lon": 104.0650, "rating": 4.3},
+  {"id": "H5", "name": "太古里博舍", "level": "奢华", "price": 1800, "district": "太古里", "lat": 30.6520, "lon": 104.0820, "rating": 4.8}
+]
